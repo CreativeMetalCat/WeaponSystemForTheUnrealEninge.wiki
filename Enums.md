@@ -5,3 +5,10 @@ Used to help to define what should object-caller do when weapon fires using this
 2. Action - Some action that is not shooting will happen(e.g _Use scope_)<br/>
 
 ***
+
+## Weapon Type
+Used to help to find weapon data in the table without needing to write name each time 
+### Default Values
+<br/>
+
+***
