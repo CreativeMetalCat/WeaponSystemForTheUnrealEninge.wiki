@@ -7,7 +7,7 @@ Learn how to properly use this addon
 * [Create New Weapon](https://github.com/CreativeMetalCat/WeaponSystemForTheUnrealEninge/wiki/Creating-new-weapon)
 ***
 ## Important Info
-* [Fixing Errors](https://github.com/CreativeMetalCat/WeaponSystemForTheUnrealEninge/wiki/Fixing-Errors)
+* [Fixing Errors/Minor Things](https://github.com/CreativeMetalCat/WeaponSystemForTheUnrealEninge/wiki/Fixing-Errors-and-Small-Issues)
 
 ***
 ## Class Info
